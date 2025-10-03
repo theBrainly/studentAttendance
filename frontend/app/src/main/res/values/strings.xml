@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">IERT Attendance</string>
+    <string name="student_management">Student Management</string>
+    <string name="attendance">Attendance</string>
+    <string name="reports">Reports</string>
+    <string name="add_student">Add Student</string>
+    <string name="mark_attendance">Mark Attendance</string>
+    <string name="generate_report">Generate Report</string>
+</resources>
